@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: GSE - Rational Agent
+## Notes: Shield Slam, Revenge and Shield Block sequence for WoW Forever.
+## Author: Yiannis
+## Version: 1.0.0
+## Dependencies: GSE, GSE_Utils
+
+GSE_RationalAgent.lua
